@@ -1,0 +1,12 @@
+﻿@using MvcCv.Models.Entity
+@model List<TblSosyalMedya>
+
+<div class="social-icons">
+    @foreach (var item in Model)
+    {
+      <a class="social-icon" href="@item.Link" target="_blank" rel="noopener noreferrer"><i class="@item.icon"></i></a>
+    }
+    @*<a class="social-icon" href="#"><i class="fab fa-github"></i></a>
+    <a class="social-icon" href="#"><i class="fab fa-twitter"></i></a>
+    <a class="social-icon" href="#"><i class="fab fa-facebook-f"></i></a>*@
+</div>

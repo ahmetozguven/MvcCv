@@ -1,0 +1,12 @@
+﻿@using MvcCv.Models.Entity
+@model List<TblHobilerim>
+<div class="resume-section-content">
+    <h2 class="mb-5">Hobilerim</h2>
+    @foreach (var x in Model)
+    {
+        <div class="subheading mb-3">@x.Aciklama1</div>
+        <div>@x.Aciklama2</div>
+        <br>
+    }
+</div>
+

@@ -1,0 +1,66 @@
+﻿@using MvcCv.Models.Entity
+@model List<TblSertifikalarim>
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<!DOCTYPE html>
+<html>
+<body class="hold-transition sidebar-mini">
+            <!-- Content Header (Page header) -->
+            <!-- Main content -->
+            <section class="content">
+                <div class="container-fluid">
+                    <div class="row">                 
+                        <!-- /.col -->
+                        <div class="col-md-12">
+                            <div class="card">
+                                <div class="card-header p-2">
+                                </div><!-- /.card-header -->
+                                <div class="card-body">
+                                        <div class="tab-pane" id="timeline">
+                                            <!-- The timeline -->
+                                            <div class="timeline timeline-inverse">
+                                                <!-- timeline time label -->
+                                                @foreach (var item in Model)
+                                                {
+                                                <div class="time-label">
+                                                    <a href="/Sertifika/SertifikaGetir/@item.ID" class="btn btn-success text-bold">@item.Tarih</a>
+                                                        
+                                                   
+                                                </div>
+                                                <!-- /.timeline-label -->
+                                                <!-- timeline item -->
+                                                <div>
+                                                    <i class="fas fa-comment bg-primary"></i>
+
+                                                    <div class="timeline-item">
+                                                                                                        <div class="timeline-body">@item.Aciklama
+                                                        </div>
+                                                        
+                                                    </div>
+                                                </div>
+                                                }
+                                                </div>
+                                            <a href="/Sertifika/YeniSertifika/" class="btn btn-info">Yeni Sertifika Girişi</a>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <!-- /.tab-content -->
+                                </div><!-- /.card-body -->
+                            </div>
+                            <!-- /.nav-tabs-custom -->
+                        </div>
+                        <!-- /.col -->
+                    </div>
+                    <!-- /.row -->
+            </section>
+            <!-- /.content -->
+        <!-- /.content-wrapper -->
+        <!-- Control Sidebar -->
+</body>
+</html>
+
+
